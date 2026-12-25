@@ -1,38 +1,48 @@
 # SHAWNMU0424
 
-## AI Product Manager · AI Application Developer
+## AI Product Manager · AI Application Developer · Educator
 
-I turn complex workflows into dependable AI products—from product discovery and MVP validation to agent orchestration, Python integrations, and production reliability.
+I work at the intersection of AI product delivery, application engineering, and applied teaching—turning complex workflows into useful, testable AI systems.
 
-## Selected AI work
+## Experience
 
-### Enterprise Customer-Service Assistant *(anonymized)*
+### AI Product Manager & AI Application Developer · Large-Enterprise Customer-Service Center *(organization anonymized)*
+**Apr–Aug 2026**
 
-- Designed multi-agent workflows spanning intent recognition, parameter extraction and validation, API orchestration, and response composition.
-- Built Python workflow nodes and post-processing that translate structured service data into clear, user-facing answers.
-- Worked with locally deployed Qwen models, RAG, structured prompting, and latency/cost optimization.
-- Designed retry and fallback paths for timeouts, failed calls, empty results, and missing parameters.
-- Wrote PRDs, operating guides, and repeatable MVP demonstrations to align product, engineering, and business teams.
+- Helped design a multi-agent customer-service assistant, breaking service journeys into intent recognition, parameter extraction and validation, API orchestration, and response composition.
+- Built Python workflow integrations and post-processing to turn structured service responses into clear, policy-aligned language.
+- Worked with locally deployed Qwen models, RAG, few-shot prompting, and prompt optimization.
+- Designed production-oriented retries and fallbacks for timeouts, failed API calls, empty results, and missing parameters.
+- Produced MVP demos, PRDs, and operating guides to connect business requirements with engineering implementation.
 
-*Employer-specific business details and internal performance figures are intentionally omitted from this public profile.*
+### Vocational College Educator & AI Product Manager · Current
 
-## Personal project
+- Teaching while contributing to AI product planning and application development.
+- Participating in the development of **碣石智脑 (Jieshi Zhinao) AI Teaching Platform**, a provincial-level intelligent-agent project.
+- Focused on translating AI capabilities into practical teaching workflows, demonstrable MVPs, and repeatable operating procedures.
 
-### [AI 剧本杀 · v2.2.2](https://github.com/SHAWNMU0424/workroom/tree/main/releases/v2.2.2)
+## Selected project work
 
-A Chinese-language, third-person 3D investigation game with five cases, 90 searchable locations, 84 animated search interactions, evidence analysis, witness challenges, multi-stage puzzles, and timeline-based deduction. The public Windows package contains no API key and can be played offline.
+### Enterprise Customer-Service Multi-Agent Assistant *(anonymized)*
 
-![In-game investigation scene](https://raw.githubusercontent.com/SHAWNMU0424/workroom/main/assets/v2.2.2/campus-investigation.jpg)
+A workflow-oriented assistant for faster cross-system information lookup. My work covered agent-flow design, Python execution nodes, structured-data-to-language mapping, local-model adaptation, and failure handling.
+
+### 碣石智脑 AI Teaching Platform
+
+Contributing to the development of a provincial-level AI teaching-agent platform, bringing together product thinking, AI application development, and practical educational use cases.
 
 ## Toolkit
 
-**AI & product:** Multi-Agent workflows · RAG · Qwen · Prompt engineering · PRDs · MVP validation · production fallbacks
-**Application development:** Python · FastAPI · React · TypeScript · Three.js · SQLite
+**AI:** Multi-Agent orchestration · RAG · Qwen · Prompt engineering · local LLM deployment · production fallbacks  
+**Product & teaching:** Product requirements · PRDs · MVP validation · technical documentation · teaching workflows  
+**Development:** Python · FastAPI · React · TypeScript · Three.js · SQLite
 
 ---
 
 ### 中文简介
 
-**AI 产品经理 / AI 应用开发**。关注把复杂业务流程落地为可验证、可维护的 AI 应用，涵盖产品需求与 MVP 验证、多智能体工作流、Python 接口集成、本地大模型与 RAG，以及超时、失败、空结果和缺参等异常兜底。
+**AI 产品经理 / AI 应用开发 / 大专教师**。现阶段一边承担教学工作，一边参与 AI 产品与应用研发，参与**碣石智脑 AI 教学平台**研发，该平台为省级智能体项目。
 
-工作项目已做匿名化处理，未公开具体单位、客户业务细节及内部性能数据。个人项目是中文五案 3D 推理游戏 **AI 剧本杀**。
+此前在**大型企业客服中心（单位匿名）**从事 AI 产品与应用开发，参与智能客服多智能体工作流、Python 节点集成、本地 Qwen、RAG、Prompt 优化、接口异常兜底以及 PRD 和操作文档沉淀。
+
+公开主页对前一段经历做了匿名化处理，未披露具体单位、客户业务细节、内部架构数量或性能数据。
